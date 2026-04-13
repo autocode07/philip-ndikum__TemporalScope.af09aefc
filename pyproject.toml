@@ -23,7 +23,7 @@ dependencies = [
   # General Machine Learning and Statistics
   "scikit-learn>=1.5.1", # Scikit-Learn: Essential machine learning library for classification, regression, and clustering.
   "lightgbm>=4.5.0",     # LightGBM: Gradient-boosted decision tree library that's efficient for high-dimensional data.
-  "statsmodels>=0.14.2", # Statsmodels: Provides statistical models and hypothesis tests, useful for traditional time series analysis.
+  "statsmodels>=0.14.6", # Statsmodels: Provides statistical models and hypothesis tests, useful for traditional time series analysis.
 
   # Data Manipulation and Storage
   "pandas>=1.5.0",           # Pandas: Required for DataFrame operations and compatibility with Narwhals.
