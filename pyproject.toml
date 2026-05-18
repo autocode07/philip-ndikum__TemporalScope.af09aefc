@@ -26,7 +26,7 @@ dependencies = [
   "statsmodels>=0.14.2", # Statsmodels: Provides statistical models and hypothesis tests, useful for traditional time series analysis.
 
   # Data Manipulation and Storage
-  "pandas>=1.5.0",           # Pandas: Required for DataFrame operations and compatibility with Narwhals.
+  "pandas>=2.3.3",           # Pandas: Required for DataFrame operations and compatibility with Narwhals.
   "narwhals>=0.2.3",         # Narwhals: Backend-agnostic DataFrame operations, primary DataFrame interface.
 
   # Specialized Computation
